@@ -1,0 +1,10 @@
+name = "cfnew-proxy"
+main = "_worker.js"
+compatibility_date = "2026-01-20"
+
+[vars]
+u = "9f4c2a7b-3d81-4e6f-9a2c-5b8e1f6a3d47"
+
+[[kv_namespaces]]
+binding = "C"
+id = "0a1db6ca479e45cda137b6e1eafe8533"
